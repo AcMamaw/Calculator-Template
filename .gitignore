@@ -1,0 +1,21 @@
+# Ignore Visual Studio temporary files, build results, and cache
+.vs/
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+*.user
+*.suo
+*.cache
+*.db
+*.db-shm
+*.db-wal
+*.pdb
+*.tmp
+*.log
+
+# Rider / JetBrains
+.idea/
+
+# VS Code
+.vscode/
